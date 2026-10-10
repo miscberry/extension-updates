@@ -1,0 +1,17 @@
+{
+  "addons": {
+    "claude-bridge@chrisbennett.ca": {
+      "updates": [
+        {
+          "version": "1.3.0",
+          "update_link": "https://raw.githubusercontent.com/miscberry/claude-bridge-updates/main/claude_bridge_for_firefox-1.3.0.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
