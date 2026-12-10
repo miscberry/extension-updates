@@ -3,8 +3,8 @@
     "claude-bridge@chrisbennett.ca": {
       "updates": [
         {
-          "version": "1.5.0",
-          "update_link": "https://raw.githubusercontent.com/miscberry/extension-updates/main/claude_bridge_for_firefox-1.5.0.xpi",
+          "version": "1.6.0",
+          "update_link": "https://raw.githubusercontent.com/miscberry/extension-updates/main/wisp-1.6.0.xpi",
           "applications": {
             "gecko": {
               "strict_min_version": "142.0"
